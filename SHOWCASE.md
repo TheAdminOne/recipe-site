@@ -68,7 +68,7 @@ place.
   - `images/` — photos; `images/gallery/` — gallery photos; `images/brand-logo.svg` — logo/favicon.
 - **Booking form:** front-end only today — it validates, shows errors, and confirms the reservation. It does **not** send data to a server yet; connect Formspree / Google Form / email when live orders are needed.
 - **Photos:** freely licensed (Wikimedia Commons) with attribution in `CREDITS.md` and `images/credits.csv`.
-- **Live URL:** `https://mrnayekofficial.github.io/recipe-site/`
+- **Live URL:** `https://theadminone.github.io/recipe-site/`
 
 ---
 

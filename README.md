@@ -21,7 +21,7 @@ npx serve .
 3. In the repo, go to **Settings → Pages** → under **Branch**, select `main` and
    `/ (root)` → **Save**.
 4. Wait 2–3 minutes, then visit
-   `https://mrnayekofficial.github.io/recipe-site/`.
+   `https://theadminone.github.io/recipe-site/`.
 
 ## Files
 
